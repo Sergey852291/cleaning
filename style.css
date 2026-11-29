@@ -95,7 +95,7 @@ a {
 	padding-block: 15px;
 }
 
-.brand, .header-phone, .button {
+.brand, .header-phone, .hero-phone, .button {
 	display: inline-flex;
 	align-items: center;
 	gap: 10px;
@@ -154,14 +154,40 @@ h1 em {
 	color: var(--green);
 }
 
-.intro, .contacts p {
+.hero-features, .contacts p {
 	color: var(--muted);
 	font-size: clamp(1rem, 1.45vw, 1.2rem);
 }
 
-.intro {
-	max-width: 39ch;
+.hero-features {
+	display: grid;
+	gap: 8px;
+	list-style: none;
+	padding: 0;
 	margin-block: 20px 26px;
+}
+
+.hero-features li {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.hero-features img {
+	flex: none;
+}
+
+.hero-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.hero-phone {
+	color: var(--green);
+	font-weight: 650;
+	white-space: nowrap;
 }
 
 .button {
@@ -412,7 +438,7 @@ address a:hover {
 		min-height: 0;
 	}
 	
-	.intro {
+	.hero-features {
 		margin-block: 22px 30px;
 	}
 	
